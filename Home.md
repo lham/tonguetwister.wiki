@@ -65,7 +65,7 @@ Type `T` | Type name | Status
 Chunk  | Status
 :---   | ---      
 `BITD` | Complete.
-`CAS*` | 
+`CAS*` | Complete.
 `CASt` | Done but needs refactoring, move common data into the cast member chunk itself.
 <code>ccl </code>&nbsp; | 
 `Cinf` | 
