@@ -29,14 +29,14 @@ Chunk  | Status
 `RTE0` |
 `RTE1` |
 `RTE2` |
-`Sord` |
+`Sord` | Complete
 `STXT` |
 `THUM` | Complete
 `VWFI` |
 `VWSC` |
 `XTRl` |
 
-### Cast member data docmunetation
+### Cast member data documentation
 
 Type `T` | Type name | Status
 ---:     | ---       | ---
@@ -64,35 +64,35 @@ Type `T` | Type name | Status
 
 Chunk  | Status
 :---   | ---      
-`BITD` | Complete.
-`CAS*` | Complete.
+`BITD` | Complete
+`CAS*` | Complete
 `CASt` | Done but needs refactoring, move common data into the cast member chunk itself.
 <code>ccl </code>&nbsp; | 
 `Cinf` | 
-`CLUT` | Not done.
+`CLUT` | Not done
 `DCRF` | 
-`ediM` | Not done.
+`ediM` | Not done
 `Fmap` | Old parser, status unclear
 `free` | Complete. Yet the exact use remains unknown.
 `FXmp` | Old parser, status unclear
 `imap` | Complete. *Unknowns remain.*
 `junk` | Complete. Yet the exact use remains unknown.
-`KEY*` | Complete.
+`KEY*` | Complete
 `Lctx` | Old parser, status unclear
 `Lnam` | Old parser, status unclear
 `Lscr` | Old parser, status unclear
-`MCsL` | 
-`mmap` | Complete. *Unknown remain.*
-`RIFX` | Unknown chunk.
-`RTE0` | Unknown chunk.
-`RTE1` | Unknown chunk.
-`RTE2` | Unknown chunk.
-`Sord` | 
+`MCsL` | Complete. *Unknowns remain.*
+`mmap` | Complete. *Unknowns remain.*
+`RIFX` | Unknown chunk
+`RTE0` | Unknown chunk
+`RTE1` | Unknown chunk
+`RTE2` | Unknown chunk
+`Sord` | Complete
 `STXT` | Old parser, status unclear
-`THUM` | Complete.
+`THUM` | Complete
 `VWFI` | 
 `VWSC` | Partially complete. *Unknowns remain*
-`XTRl` | Unknown chunk.
+`XTRl` | Unknown chunk
 
 ### Cast member data
 
