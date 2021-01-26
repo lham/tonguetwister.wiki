@@ -87,7 +87,7 @@ Chunk  | Status
 `RTE0` | Unknown chunk
 `RTE1` | Unknown chunk
 `RTE2` | Unknown chunk
-`Sord` | Complete
+`Sord` | Complete. *Unknowns remain.*
 `STXT` | Old parser, status unclear
 `THUM` | Complete
 `VWFI` | 
